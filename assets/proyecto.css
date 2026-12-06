@@ -162,3 +162,11 @@ section{padding:clamp(44px,6vw,88px) 0}.cover,.contact{background:var(--green);c
     margin-top: 8px;
   }
 }
+
+.research-profile-pending {
+  display: inline-block;
+  padding: 5px 13px;
+  border: 1px solid #d5ddd2;
+  border-radius: 20px;
+  color: #456058;
+}
