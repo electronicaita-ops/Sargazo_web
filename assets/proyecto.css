@@ -4,36 +4,52 @@ section{padding:clamp(44px,6vw,88px) 0}.cover,.contact{background:var(--green);c
 @media(max-width:760px){.top{flex-wrap:wrap;gap:8px}nav{flex-wrap:wrap;font-size:.86rem}.hero-grid,.split,.phases,.uses,.roster{grid-template-columns:1fr}.hero-grid{gap:0}.ocean{min-height:245px;margin-inline:-20px}.funding{flex-wrap:wrap;gap:12px}.fund small{margin-left:0}.studies{gap:12px}.roster{gap:0}.intro{padding-bottom:32px}footer .container{align-items:flex-start;flex-direction:column;gap:5px}}
 
 .institutional-logos {
-  display: grid;
-  grid-template-columns: 1.4fr 1.2fr repeat(5, 1fr);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   align-items: center;
-  gap: clamp(12px, 2vw, 28px);
+  gap: 6px 14px;
   margin-bottom: 0;
-  padding-block: 14px 18px;
+  padding-block: 6px 10px;
   list-style: none;
+}
+
+.institutional-logos li {
+  display: grid;
+  place-items: center;
+  width: 104px;
+  height: 28px;
 }
 
 .institutional-logos img {
   display: block;
-  width: 100%;
-  height: clamp(38px, 6vw, 64px);
-  object-fit: contain;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 24px;
+}
+
+.institutional-logos img[src$="uady.svg"],
+.institutional-logos img[src$="usp-vertical.png"] {
+  max-height: 22px;
 }
 
 @media (max-width: 760px) {
   .institutional-logos {
-    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 4px 10px;
   }
 
   .institutional-logos li {
-    grid-column: span 2;
+    width: 82px;
+    height: 24px;
   }
 
-  .institutional-logos li:nth-child(-n+2) {
-    grid-column: span 3;
+  .institutional-logos img {
+    max-height: 20px;
   }
 
-  .institutional-logos li:nth-child(6) {
-    grid-column: 2 / span 2;
+  .institutional-logos img[src$="uady.svg"],
+  .institutional-logos img[src$="usp-vertical.png"] {
+    max-height: 18px;
   }
 }
